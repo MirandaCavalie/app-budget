@@ -1,0 +1,8 @@
+/*
+   es-MX is the default/base language.
+   All String(localized:) keys are already in Mexican Spanish.
+   This file can contain Mexico-specific overrides if needed.
+*/
+
+/* Regional overrides */
+"Tu dinero, bajo control" = "Tu lana, bajo control";

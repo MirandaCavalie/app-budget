@@ -1,0 +1,58 @@
+name: iOS Build & Test
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'Finanzas/**'
+  pull_request:
+    branches: [main]
+    paths:
+      - 'Finanzas/**'
+
+jobs:
+  build-and-test:
+    runs-on: macos-14
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Select Xcode version
+        run: sudo xcode-select -s /Applications/Xcode_15.4.app
+
+      - name: Build
+        run: |
+          xcodebuild build \
+            -project Finanzas/Finanzas.xcodeproj \
+            -scheme Finanzas \
+            -destination 'platform=iOS Simulator,name=iPhone 15,OS=17.5' \
+            -configuration Debug \
+            CODE_SIGNING_ALLOWED=NO
+
+      - name: Run Tests
+        run: |
+          xcodebuild test \
+            -project Finanzas/Finanzas.xcodeproj \
+            -scheme Finanzas \
+            -destination 'platform=iOS Simulator,name=iPhone 15,OS=17.5' \
+            -configuration Debug \
+            CODE_SIGNING_ALLOWED=NO
+
+  # TestFlight upload on merge to main
+  deploy-testflight:
+    needs: build-and-test
+    runs-on: macos-14
+    if: github.ref == 'refs/heads/main' && github.event_name == 'push'
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Select Xcode
+        run: sudo xcode-select -s /Applications/Xcode_15.4.app
+
+      # TODO: Configure code signing with match/fastlane
+      # - name: Install certificates
+      # - name: Archive
+      # - name: Upload to TestFlight
+      - name: Placeholder
+        run: echo "TestFlight deployment not yet configured"

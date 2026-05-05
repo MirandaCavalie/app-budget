@@ -1,0 +1,123 @@
+/* App */
+"Finanzas" = "Finanzas";
+"Tu dinero, bajo control" = "Your money, under control";
+
+/* Tabs */
+"Inicio" = "Home";
+"Movimientos" = "Transactions";
+"Presupuesto" = "Budget";
+"Analisis" = "Insights";
+"Ajustes" = "Settings";
+
+/* Dashboard */
+"Ingresos" = "Income";
+"Gastos" = "Expenses";
+"Balance" = "Balance";
+"Alertas" = "Alerts";
+"Gastos por categoria" = "Spending by category";
+"Sin datos" = "No data";
+"Agrega transacciones para ver tus gastos" = "Add transactions to see your spending";
+"Ultimos movimientos" = "Recent transactions";
+"Ver todos" = "See all";
+"Sin movimientos" = "No transactions";
+"No hay movimientos este mes" = "No transactions this month";
+
+/* Transactions */
+"Buscar movimiento" = "Search transactions";
+"Filtrar" = "Filter";
+"Todas" = "All";
+"Categoria" = "Category";
+"Nuevo movimiento" = "New transaction";
+"Monto" = "Amount";
+"Moneda" = "Currency";
+"Tipo" = "Type";
+"Gasto" = "Expense";
+"Ingreso" = "Income";
+"Transferencia" = "Transfer";
+"Detalles" = "Details";
+"Comercio o descripcion" = "Merchant or description";
+"Fecha" = "Date";
+"Banco (opcional)" = "Bank (optional)";
+"Cancelar" = "Cancel";
+"Guardar" = "Save";
+"Eliminar movimiento" = "Delete transaction";
+"Eliminar" = "Delete";
+
+/* Budget */
+"Sin presupuestos" = "No budgets";
+"Crea un presupuesto para controlar tus gastos por categoria" = "Create a budget to control your spending by category";
+"Nuevo presupuesto" = "New budget";
+"Limite mensual" = "Monthly limit";
+"utilizado" = "used";
+
+/* Insights */
+"Mayor gasto" = "Top spending";
+"Movimientos" = "Transactions";
+"Promedio diario" = "Daily average";
+"Asistente financiero" = "Financial assistant";
+"Preguntale a la IA sobre tus finanzas en lenguaje natural" = "Ask AI about your finances in natural language";
+"Iniciar conversacion" = "Start conversation";
+"Pregunta sobre tus finanzas..." = "Ask about your finances...";
+"Analizando..." = "Analyzing...";
+
+/* Categories */
+"Supermercado" = "Groceries";
+"Transporte" = "Transport";
+"Restaurantes" = "Restaurants";
+"Entretenimiento" = "Entertainment";
+"Servicios" = "Utilities";
+"Transferencia" = "Transfer";
+"Salario" = "Salary";
+"Compras" = "Shopping";
+"Salud" = "Health";
+"Educacion" = "Education";
+"Vivienda" = "Housing";
+"Ahorro" = "Savings";
+"Otro" = "Other";
+
+/* Settings */
+"Cuenta" = "Account";
+"Nombre" = "Name";
+"Email" = "Email";
+"Suscripcion" = "Subscription";
+"Preferencias" = "Preferences";
+"Pais" = "Country";
+"Categorias" = "Categories";
+"Notificaciones" = "Notifications";
+"Configurar captura automatica" = "Set up auto capture";
+"Datos" = "Data";
+"Exportar datos" = "Export data";
+"Eliminar cuenta y datos" = "Delete account and data";
+"Acerca de" = "About";
+"Version" = "Version";
+"Politica de privacidad" = "Privacy policy";
+"Terminos de uso" = "Terms of use";
+"Cerrar sesion" = "Sign out";
+
+/* Onboarding */
+"Captura automatica" = "Auto capture";
+"Registra gastos desde las notificaciones de tu banco" = "Track expenses from your bank notifications";
+"Presupuestos" = "Budgets";
+"Controla cuanto gastas en cada categoria" = "Control how much you spend in each category";
+"Analisis con IA" = "AI Analysis";
+"Entiende tus patrones de gasto con inteligencia artificial" = "Understand your spending patterns with AI";
+"Desliza para continuar" = "Swipe to continue";
+"Selecciona tu pais" = "Select your country";
+"Esto nos ayuda a configurar tu moneda y bancos" = "This helps us set up your currency and banks";
+"Todo listo!" = "All set!";
+"Tu app de finanzas esta configurada" = "Your finance app is configured";
+"Comenzar" = "Get started";
+
+/* Auth */
+"Continuar con Apple" = "Continue with Apple";
+"Desbloquear Finanzas" = "Unlock Finanzas";
+"Usar Face ID" = "Use Face ID";
+
+/* Countries */
+"Mexico" = "Mexico";
+"Argentina" = "Argentina";
+"Colombia" = "Colombia";
+"Chile" = "Chile";
+"Peru" = "Peru";
+"Brasil" = "Brazil";
+"Otro" = "Other";
