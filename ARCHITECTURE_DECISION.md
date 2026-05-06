@@ -99,7 +99,7 @@ Expo's managed workflow **does not support** `UNNotificationServiceExtension` or
 4. **No meaningful code reuse argument.** The existing web backend is Python/FastAPI. Neither React Native nor Flutter can reuse Python code. The backend will continue running as the API server — the mobile app is a new client, not a code fork.
 
 5. **StoreKit 2 (subscriptions) is Swift-native.** The monetization layer (Premium subscriptions) works best with Apple's first-party StoreKit 2 API, which is designed for Swift.
-
+  
 ### Risk: No Android
 
 **Mitigation:** Design the backend API to be client-agnostic. When Android demand justifies it, build a Kotlin/Jetpack Compose app — or evaluate KMP (Kotlin Multiplatform) for shared business logic at that point. Android's notification system is fundamentally different (Notification Listener Service with full access), so the notification engine would need to be rewritten regardless.

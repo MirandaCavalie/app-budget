@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(flutter --version)",
+      "Bash(where flutter:*)",
+      "Read(//c/Users/Miranda/flutter/bin/**)",
+      "Read(//c/flutter/bin/**)",
+      "Read(//c/Users/Miranda/Documents/Proyectos/app-budget/$LOCALAPPDATA/flutter/bin/**)",
+      "Read(//c/Users/Miranda/**)",
+      "Bash(find C:/Users/Miranda/Documents/Proyectos/app-budget -maxdepth 2 -type f -name *.md -o -name *.toml -o -name *.yaml -o -name *.yml -o -name *.json -o -name *.swift)",
+      "Bash(mkdir -p assets/images)",
+      "Bash(mkdir -p assets/icons)",
+      "Bash(touch assets/images/.gitkeep)",
+      "Bash(touch assets/icons/.gitkeep)"
+    ]
+  }
+}
